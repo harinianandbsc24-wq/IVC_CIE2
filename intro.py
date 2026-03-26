@@ -1,0 +1,10 @@
+A = input("Enter name: ")
+B = input("Enter class: ")
+C = input("Enter section: ")
+D = input("Enter USN: ")
+
+print("Hello")
+print("My name is", A)
+print("I am in class", B)
+print("My section is", C)
+print("My USN is", D)
